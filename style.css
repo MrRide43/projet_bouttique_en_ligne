@@ -1,0 +1,290 @@
+/*=== Partie CSS page index.html ===*/
+
+/* Section carrousel Image */
+
+.section1 {
+    height: 60%;
+    background-color: black;
+}
+
+.imageCoursel{
+    display: block;           
+    margin: 0 auto;            
+    max-width: 100%;         
+    height: 100%;              
+    object-fit: contain; 
+}
+
+/* Fin section carrousel Image */
+
+/* Section carrousel Avis */
+
+.Avis {
+    height: 30%;
+    background-color: #d9d9d9;
+}
+
+.blocAvis {
+    height: auto;
+    padding: 5em;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    text-align: center;
+}
+
+/* Fin section carrousel Avis */
+
+/* Section Partenaire */
+
+.blocPartenaire{
+    display: flex;
+    margin: auto;
+    width: 80%;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.imagepartenaire{
+    width: 150px;
+    height: 150px;
+    object-fit: contain; 
+    margin-bottom: 0.5rem; }
+
+.partenaire{
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center;
+    width: 200px; 
+    margin: 1rem;
+}
+
+.divAvis{
+    margin: 3rem;
+    height: 6rem;
+}
+
+.imageAvis {
+    width: 100%;
+}
+
+/* Partenaire */
+
+/*=== Partie CSS page index.html ===*/
+
+/*=== Partie CSS page a_propos.html ===*/
+
+.bloc_Histoire{
+    width: 80%;
+    margin: 0 auto;
+    padding: 3em;
+}
+
+.bloc_Histoire h1{
+    text-align: center;
+}
+
+.bloc_Histoire p{
+    text-align: justify;
+}
+
+.bloc_maps{
+    display: flex;
+    justify-content: center;
+}
+
+.blocLienIntro {
+    position: relative;
+    display: inline-block;
+    margin: 2em;
+}
+
+.blocLienIntro::before {
+    content: "";
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, #b16cea, #ff5e69, #ff8e56, #ffa87b);
+    z-index: -1;
+    transition: transform 0.3s ease-in-out;
+}
+
+.boutonIntro {
+    position: relative;
+    background-color: black;
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: inline-block;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    z-index: 1;
+}
+
+.bloc_contacte{
+    display: flex;
+    justify-content: center;
+    padding: 3em;
+}
+
+/*=== Partie CSS page a_propos.html ===*/
+
+/*=== Partie CSS page boutique.html ===*/
+
+.section_card{
+    width: 80%;
+    margin: 0 auto;
+    padding: 3em;
+}
+
+.bloc_Card{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8em;
+    row-gap: 5em;
+    margin: 0 auto;
+    text-align: center;
+    align-items: center;
+}
+
+/*=== Partie CSS page boutique.html ===*/
+
+/*=== Partie CSS page FAQ.html ===*/
+
+.bloc_accordeons{
+    width: 90%;
+    margin: 0 auto;
+    padding: 10em;
+}
+
+/*=== Partie CSS page FAQ.html ===*/
+
+
+/*=== Partie CSS page connexion.html ===*/
+
+.bloc_connexion{
+    margin: 0 auto;
+    width: 70%;
+    padding: 10em;
+}
+
+/*=== Partie CSS page connexion.html ===*/
+
+/*=== Partie CSS page contact.html ===*/
+
+.contact-form {
+    width: 80%;
+    padding: 1em;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    width: 65%;
+}
+
+.form-group label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #f0f4f8;
+    font-size: 14px;
+    color: #666666;
+    box-sizing: border-box;
+    resize: vertical;
+}
+/*=== Partie CSS page contact.html ===*/
+
+/*=== Section Footer pour toutes les pages ===*/
+
+footer {
+    background-color: #604E4B;
+}
+
+.footerBis {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.logoFooter {
+    width: 200px;
+}
+
+.contactClub {
+    padding: 20px;
+}
+
+.contactClub img {
+    width: 40px; /* Taille des icônes */
+    height: auto; /* Garde les proportions */
+    margin-right: 10px; /* Espace entre l'icône et le texte */
+}
+
+.contactClub p {
+    display: inline-block;
+    margin: 0; /* Enlève les marges par défaut autour du texte */
+}
+
+.contactClub .contactItem {
+    display: flex;
+    align-items: center; /* Aligne les icônes et le texte verticalement au centre */
+    margin-bottom: 10px; /* Espace entre chaque élément contact */
+}
+
+.lienSociaux img {
+    width: 70px;
+    padding: 15px;
+    transition: filter 0.3s ease; /* Transition pour un effet fluide */
+}
+
+.lienSociaux img:hover {
+    filter: brightness(0) saturate(100%) invert(22%) sepia(100%) saturate(5935%) hue-rotate(1deg) brightness(99%) contrast(109%);
+    /* Ce filtre change l'image en rouge, tu peux ajuster cette valeur */
+}
+.footerLinks {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    width: 70%;
+    margin: 0 auto;
+    padding-bottom: 2em;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footerLinks a {
+    text-decoration: none;
+    color: white;
+}
+
+.footerLinks a:hover {
+    text-decoration: underline;
+}
+
+/*=== Footer ===*/
