@@ -1,4 +1,4 @@
-/*=== Partie CSS page index.html ===*/
+/*=== Partie CSS page index.html (format desktop) ===*/
 
 /* Section carrousel Image */
 
@@ -74,9 +74,78 @@
 
 /* Partenaire */
 
-/*=== Partie CSS page index.html ===*/
+/*=== Partie CSS page index.html (format desktop) ===*/
 
-/*=== Partie CSS page a_propos.html ===*/
+/*=== Partie CSS page index.html (format tablette) ===*/
+
+@media (max-width: 768px) {
+    body{
+        width: 100%;
+    }
+
+    .blocPartenaire {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1em;
+        row-gap: 1em;
+        margin: 0 auto;
+        text-align: center;
+        align-items: center;
+    }
+
+    .partenaire {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 200px;
+        margin: 1rem;
+    }
+
+    .blocAvis {
+        height: auto;
+        padding: 1em;
+        width: 80%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        text-align: center;
+    }
+    
+}
+
+/*=== Partie CSS page index.html (format tablette) ===*/
+
+/*=== Partie CSS page index.html (format smartphone) ===*/
+
+@media (max-width: 426px){
+    .Avis {
+        height: 50%;
+        background-color: #d9d9d9;
+    }
+
+    .blocPartenaire{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footerBis {
+        font-family: 'Poppins', sans-serif;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        width: 80%;
+        margin: 0 auto;
+    }
+}
+
+/*=== Partie CSS page index.html (format smartphone) ===*/
+
+/*=== Partie CSS page a_propos.html (format desktop) ===*/
 
 .bloc_Histoire{
     width: 80%;
@@ -138,9 +207,51 @@
     padding: 3em;
 }
 
-/*=== Partie CSS page a_propos.html ===*/
+/*=== Partie CSS page a_propos.html (format desktop) ===*/
 
-/*=== Partie CSS page boutique.html ===*/
+/*=== Partie CSS page a_propos.html (format tablette) ===*/
+
+@media (max-width: 768px) {
+    .blocLienIntro {
+        position: relative;
+        display: inline-block;
+        margin: 0.5em;
+    }
+
+    .blocLienIntro::before {
+        content: "";
+        position: absolute;
+        top: 0.5rem;
+        left: 0.5rem;
+        width: 99%;
+        height: 102%;
+        background: linear-gradient(45deg, #b16cea, #ff5e69, #ff8e56, #ffa87b);
+        z-index: -1;
+        transition: transform 0.3s ease-in-out;
+    }
+}
+
+/*=== Partie CSS page a_propos.html (format tablette) ===*/
+
+/*=== Partie CSS page a_propos.html (format smartphone) ===*/
+
+@media (max-width: 426px){
+    .bloc_contacte {
+        display: flex;
+        justify-content: center;
+        padding: 1em;
+    }
+
+    .bloc_Histoire {
+        width: 80%;
+        margin: 0 auto;
+        padding: 2em;
+    }
+}
+
+/*=== Partie CSS page a_propos.html (format smartphone) ===*/
+
+/*=== Partie CSS page boutique.html (format desktop) ===*/
 
 .section_card{
     width: 80%;
@@ -158,9 +269,47 @@
     align-items: center;
 }
 
-/*=== Partie CSS page boutique.html ===*/
+/*=== Partie CSS page boutique.html (format desktop) ===*/
 
-/*=== Partie CSS page FAQ.html ===*/
+/*=== Partie CSS page boutique.html (format tablette) ===*/
+
+@media (max-width: 768px){
+    .section_card {
+        width: 80%;
+        margin: 0 auto;
+        padding: 1em;
+    }
+
+    .bloc_Card {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1em;
+        row-gap: 2em;
+        margin: 0 auto;
+        text-align: center;
+        align-items: center;
+    }
+}
+
+/*=== Partie CSS page boutique.html (format tablette) ===*/
+
+/*=== Partie CSS page boutique.html (format smartphone) ===*/
+
+@media (max-width: 426px){
+    .bloc_Card {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 1em;
+        row-gap: 2em;
+        margin: 0 auto;
+        text-align: center;
+        align-items: center;
+    }
+}
+
+/*=== Partie CSS page boutique.html (format smartphone) ===*/
+
+/*=== Partie CSS page FAQ.html (format desktop) ===*/
 
 .bloc_accordeons{
     width: 90%;
@@ -168,10 +317,34 @@
     padding: 10em;
 }
 
-/*=== Partie CSS page FAQ.html ===*/
+/*=== Partie CSS page FAQ.html (format desktop)===*/
+
+/*=== Partie CSS page FAQ.html (format tablette)===*/
+
+@media (max-width: 768px){
+    .bloc_accordeons {
+        width: 90%;
+        margin: 0 auto;
+        padding: 6em;
+    }
+}
+
+/*=== Partie CSS page FAQ.html (format tablette)===*/
+
+/*=== Partie CSS page FAQ.html (format smartphone)===*/
+
+@media (max-width: 426px){
+    .bloc_accordeons {
+        width: 90%;
+        margin: 0 auto;
+        padding: 2em;
+    }
+}
+
+/*=== Partie CSS page FAQ.html (format smartphone)===*/
 
 
-/*=== Partie CSS page connexion.html ===*/
+/*=== Partie CSS page connexion.html (format desktop) ===*/
 
 .bloc_connexion{
     margin: 0 auto;
@@ -179,7 +352,32 @@
     padding: 10em;
 }
 
-/*=== Partie CSS page connexion.html ===*/
+/*=== Partie CSS page connexion.html (format desktop) ===*/
+
+/*=== Partie CSS page connexion.html (format tablette) ===*/
+
+@media (max-width: 768px){
+    .bloc_connexion {
+        margin: 0 auto;
+        width: 70%;
+        padding: 5em;
+    }
+}
+
+/*=== Partie CSS page connexion.html (format tablette) ===*/
+
+/*=== Partie CSS page connexion.html (format smartphone) ===*/
+
+@media (max-width: 426px){
+    .bloc_connexion {
+        margin: 0 auto;
+        width: 70%;
+        padding: 2em;
+    }
+}
+
+/*=== Partie CSS page connexion.html (format smartphone) ===*/
+
 
 /*=== Partie CSS page contact.html ===*/
 
@@ -216,6 +414,25 @@
     resize: vertical;
 }
 /*=== Partie CSS page contact.html ===*/
+
+/*=== Partie CSS page contact.html (format smartphon)===*/
+
+@media (max-width: 426px){
+    .contact-form {
+        padding: 1em;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form-group {
+        margin-bottom: 1.5rem;
+        width: 80%;
+    }
+}
+
+/*=== Partie CSS page contact.html (format smartphon)===*/
 
 /*=== Section Footer pour toutes les pages ===*/
 
